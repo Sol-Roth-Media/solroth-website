@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://solroth.com/sitemap.xml
