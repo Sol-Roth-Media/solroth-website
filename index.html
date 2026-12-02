@@ -5,211 +5,158 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark">
   <title>DJ Sol Roth | Built Live. Bass Music That Hits Harder.</title>
-  <meta name="description" content="DJ Sol Roth | Live electronic bass artist and hybrid performer in Los Angeles. New artist hub and concert experience launching 2027.">
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #07090d;
-      --surface: #0e131b;
-      --border: rgba(244, 241, 234, 0.12);
-      --fg: #f4f1ea;
-      --muted: #94a3b8;
-      --cyan: #38bdf8;
-      --crimson: #ef4444;
-    }
-
-    *, *::before, *::after { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      min-height: 100svh;
-      display: grid;
-      grid-template-rows: auto 1fr auto;
-      background:
-        radial-gradient(circle at 80% 10%, rgba(56, 189, 248, 0.1), transparent 44%),
-        radial-gradient(circle at 18% 20%, rgba(239, 68, 68, 0.09), transparent 42%),
-        var(--bg);
-      color: var(--fg);
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a { color: var(--cyan); text-decoration: none; }
-    a:hover { color: var(--fg); }
-
-    header.main {
-      padding: 1.1rem clamp(1.25rem, 4vw, 3rem);
-      border-bottom: 1px solid var(--border);
-    }
-
-    header.main > nav {
-      max-width: 960px;
-      margin: 0 auto;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-    }
-
-    header.main > nav > a {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.75rem;
-      color: var(--fg);
-      font-weight: 700;
-      letter-spacing: 0.06em;
-    }
-
-    .mark {
-      position: relative;
-      display: inline-grid;
-      place-items: center;
-      width: 34px;
-      height: 34px;
-      border: 1.5px solid var(--cyan);
-      border-radius: 6px;
-      background: linear-gradient(135deg, rgba(56, 189, 248, 0.16), rgba(239, 68, 68, 0.14));
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.78rem;
-      font-weight: 800;
-      letter-spacing: 0.06em;
-      color: var(--fg);
-    }
-
-    .mark::before,
-    .mark::after {
-      content: "";
-      position: absolute;
-      width: 7px;
-      height: 7px;
-    }
-
-    .mark::before {
-      top: -3px;
-      left: -3px;
-      border-top: 2px solid var(--fg);
-      border-left: 2px solid var(--fg);
-    }
-
-    .mark::after {
-      bottom: -3px;
-      right: -3px;
-      border-bottom: 2px solid var(--crimson);
-      border-right: 2px solid var(--crimson);
-    }
-
-    main {
-      max-width: 960px;
-      width: 100%;
-      margin: 0 auto;
-      padding: clamp(3rem, 8vw, 6rem) clamp(1.25rem, 4vw, 3rem);
-      display: grid;
-      align-content: center;
-    }
-
-    section > small {
-      display: block;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.78rem;
-      color: var(--cyan);
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      margin-bottom: 0.85rem;
-    }
-
-    h1 {
-      font-size: clamp(2.1rem, 5vw, 3.5rem);
-      line-height: 1.08;
-      margin: 0 0 1rem 0;
-      max-width: 18ch;
-      letter-spacing: -0.02em;
-    }
-
-    p {
-      color: #cbd5e1;
-      max-width: 58ch;
-      margin: 0 0 1.75rem 0;
-      font-size: 1.08rem;
-    }
-
-    section > footer {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.85rem;
-    }
-
-    a.primary,
-    a.outline {
-      display: inline-block;
-      padding: 0.72rem 1.25rem;
-      border-radius: 6px;
-      font-weight: 600;
-      font-size: 0.95rem;
-    }
-
-    a.primary {
-      background: var(--cyan);
-      color: #07090d;
-    }
-
-    a.primary:hover {
-      background: var(--fg);
-      color: #07090d;
-    }
-
-    a.outline {
-      border: 1px solid var(--border);
-      color: var(--fg);
-    }
-
-    a.outline:hover {
-      border-color: var(--cyan);
-      color: var(--cyan);
-    }
-
-    body > footer {
-      max-width: 960px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 1.5rem clamp(1.25rem, 4vw, 3rem) 2.5rem;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.86rem;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-    }
-  </style>
+  <meta name="description" content="DJ Sol Roth is a live electronic bass artist in Los Angeles. A new artist hub and concert experience is in production for 2027.">
+  <link rel="canonical" href="https://solroth.com/">
+  <meta property="og:title" content="DJ Sol Roth | Built Live. Bass Music That Hits Harder.">
+  <meta property="og:description" content="Live electronic bass artist in Los Angeles. New artist hub in production for 2027.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solroth.com/">
+  <meta property="og:image" content="https://solroth.com/img/ed-mic-color.webp">
+  <link rel="icon" type="image/png" href="img/logo-sr.png">
+  <link rel="stylesheet" href="css/axiom.min.css">
+  <link rel="stylesheet" href="css/axicons.css">
+  <link rel="stylesheet" href="css/brand.css">
 </head>
-<body>
-  <header class="main">
-    <nav>
-      <a href="#">
-        <span class="mark" aria-hidden="true">SR</span>
-        <span>DJ SOL ROTH</span>
-      </a>
-      <a href="https://booking.solroth.com">Bookings</a>
+<body class="axiom-body">
+  <a class="skip" href="#main-content">Skip to main content</a>
+
+  <header class="main" data-component="mobile-navbar">
+    <nav role="navigation" aria-label="Main Navigation">
+      <a href="https://solroth.com" class="brand" aria-label="DJ Sol Roth home"><img src="img/logo-sr.png" alt="SR" width="30" height="40"></a>
+      <ul class="links">
+        <li><a href="https://solroth.com" aria-current="page">Home</a></li>
+        <li><a href="https://solroth.com/proof/">Proof</a></li>
+        <li><a href="https://podcast.solroth.com">Podcast</a></li>
+        <li><a href="https://booking.solroth.com">Booking</a></li>
+        <li><a href="https://app.amazecommerce.com/shop/solroth" target="_blank" rel="noopener">Merch</a></li>
+      </ul>
+      <div class="actions">
+        <button class="menu toggle" aria-label="Toggle Menu">
+          <span class="axicon" aria-hidden="true"><svg viewBox="0 0 128 128" fill="none"><path d="M16 32h96M16 64h96M16 96h96" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </button>
+      </div>
     </nav>
   </header>
 
-  <main>
+  <main id="main-content">
+    <section class="hero" data-layout="split">
+      <div class="container">
+        <header>
+          <small>Los Angeles &bull; New artist hub in production</small>
+          <h1><img src="img/logo-scratch.png" alt="Sol Roth" width="900" height="560"></h1>
+          <p><strong>Built Live. Bass Music That Hits Harder.</strong></p>
+          <p>Millions of DJs. 1 Sol Roth. A new concert hub, music archive, and live visual experience is in production for 2027.</p>
+          <div class="actions">
+            <a class="button primary" href="https://open.spotify.com/artist/2hFn4Llkv4AkG2qF90Rgvt" target="_blank" rel="noopener">Listen on Spotify</a>
+            <a class="button outline" href="https://booking.solroth.com">Book a Live Show</a>
+            <a class="button outline" href="https://app.amazecommerce.com/shop/solroth" target="_blank" rel="noopener">Merch Store</a>
+          </div>
+        </header>
+        <figure>
+          <img src="img/ed-mic-color.webp" alt="Sol Roth at the studio microphone wearing the hand-drawn Sol Roth logo tank" width="1000" height="1792" fetchpriority="high">
+          <figcaption>Booth in progress &bull; 2027</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="hear">
+      <div class="container">
+        <header>
+          <small>First listen</small>
+          <h2>Twenty-eight seconds from the studio</h2>
+          <p>An unreleased original in progress from the Los Angeles studio (<em>Cinematic Curse</em> teaser). Finished masters arrive after the new booth is complete.</p>
+        </header>
+        <article class="card">
+          <header><small>Original work in progress</small><h3>Studio teaser</h3></header>
+          <audio controls preload="none" src="audio/teaser.mp3">Your browser does not support audio playback.</audio>
+          <footer><a class="button outline" href="/proof/">Open Proof Vault</a></footer>
+        </article>
+      </div>
+    </section>
+
     <section>
-      <small>LOS ANGELES &bull; NEW ARTIST HUB COMING SOON</small>
-      <h1>Built Live. Bass Music That Hits Harder.</h1>
-      <p>A new DJ Sol Roth concert hub, music archive, and live visual experience is currently in production for 2027.</p>
-      <footer>
-        <a href="https://booking.solroth.com" class="primary">Live Booking Desk</a>
-        <a href="https://podcast.solroth.com" class="outline">Podcast: Sol Roth Deconstructed</a>
-        <a href="https://app.amazecommerce.com/shop/solroth" class="outline" target="_blank" rel="noopener">Official Merch Store</a>
-      </footer>
+      <div class="container">
+        <figure data-band>
+          <img src="img/ed-booth-wide.webp" alt="Sol Roth behind the DJ decks and condenser microphone in the dark studio" width="1600" height="1200" loading="lazy">
+          <figcaption>Los Angeles hybrid rig &bull; Booth rebuild in progress</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="next">
+      <div class="container">
+        <header>
+          <small>Where this goes</small>
+          <h2>Follow the build</h2>
+        </header>
+        <div class="grid">
+          <article class="card filled">
+            <span class="axicon render axicon-2xl" data-name="Mic-Studio" aria-hidden="true"></span>
+            <h3>Sol Roth Deconstructed</h3>
+            <p>The documentary podcast about how the music, the rig, and the lies in this industry actually get made. Dropping 2027.</p>
+            <footer><a class="button outline" href="https://podcast.solroth.com">See the podcast</a></footer>
+          </article>
+          <article class="card filled">
+            <span class="axicon render axicon-2xl" data-name="Brand-Twitch" aria-hidden="true"></span>
+            <h3>Live concerts</h3>
+            <p>Two to four hour hybrid sets stream on Twitch as @djsolroth once the new booth passes full rehearsals. The first date will be posted here.</p>
+          </article>
+          <article class="card filled">
+            <span class="axicon render axicon-2xl" data-name="Backstage-Pass" aria-hidden="true"></span>
+            <h3>Book a show</h3>
+            <p>Festival stages, headline club nights, and private productions. Tell us the date, city, and room.</p>
+            <footer><a class="button outline" href="https://booking.solroth.com">Booking desk</a></footer>
+          </article>
+          <article class="card filled">
+            <span class="axicon render axicon-2xl" data-name="Shopping-Bag" aria-hidden="true"></span>
+            <h3>Merch, live now</h3>
+            <p>Tees and headwear carrying the hand-drawn Sol Roth logo. Available today.</p>
+            <footer><a class="button outline" href="https://app.amazecommerce.com/shop/solroth" target="_blank" rel="noopener">Shop merch</a></footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="alerts">
+      <div class="container">
+        <article class="card">
+          <header><small>First drop alert</small><h3>Hear it first</h3></header>
+          <p>Send one email to get launch alerts for the first concert, the first release, and Episode 01.</p>
+          <footer><a class="button primary" href="mailto:solroth@solrothmedia.com?subject=Sol%20Roth%20launch%20alerts">Email for launch alerts</a></footer>
+        </article>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <span>&copy; 2026 Sol Roth Media &bull; Los Angeles, CA</span>
-    <span><a href="https://app.amazecommerce.com/shop/solroth" target="_blank" rel="noopener">Merch</a> &bull; <a href="mailto:solroth@solrothmedia.com">solroth@solrothmedia.com</a> &bull; <a href="https://solrothmedia.com">solrothmedia.com</a></span>
+  <footer class="main">
+    <div class="content">
+      <div class="brand">
+        <a href="/" class="logo" aria-label="DJ Sol Roth home"><img src="img/logo-scratch.png" alt="Sol Roth" width="150" height="93"></a>
+        <p class="tagline">Built Live. Bass Music That Hits Harder.</p>
+      </div>
+      <div class="column">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="https://podcast.solroth.com">Podcast</a></li>
+          <li><a href="https://booking.solroth.com">Booking</a></li>
+          <li><a href="https://app.amazecommerce.com/shop/solroth" target="_blank" rel="noopener">Merch</a></li>
+        </ul>
+      </div>
+      <div class="column">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:solroth@solrothmedia.com">solroth@solrothmedia.com</a></li>
+          <li><a href="https://solrothmedia.com">Sol Roth Media</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>&copy; 2026 Sol Roth Media &bull; Los Angeles, CA</span>
+    </div>
   </footer>
+
+  <script src="js/axicons-site.js"></script>
+  <script src="js/render-icons.js"></script>
+  <script src="js/axiom.min.js"></script>
 </body>
 </html>
