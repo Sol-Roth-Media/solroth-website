@@ -28,7 +28,7 @@
   --a-color-outline: rgba(244, 241, 234, 0.14);
   --a-color-border: rgba(244, 241, 234, 0.14);
   --a-color-primary: #ff2e3b;
-  --a-color-primary-light: #ff6b74;
+  --a-color-primary-light: #ff8088;
   --a-color-primary-dark: #dc2626;
   --a-color-on-primary: #ffffff;
   --a-color-secondary: #38bdf8;
@@ -67,7 +67,7 @@ section[data-layout="split"] figure img { display: block; width: 100%; height: a
 section[data-layout="split"] figure figcaption { position: absolute; inset: auto 0 0 0; padding: 0.9rem 1.1rem;
   background: linear-gradient(to top, rgba(7, 9, 13, 0.95), transparent);
   font-family: var(--a-font-family-mono); font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: #cbd5e1; }
-section.hero small { display: block; font-family: var(--a-font-family-mono); font-size: 0.78rem; letter-spacing: 0.16em;
+section.hero small { display: block; font-family: var(--a-font-family-mono); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.16em;
   text-transform: uppercase; color: var(--a-color-primary-light); margin-bottom: 0.9rem; }
 section[data-layout="split"] p { color: #cbd5e1; max-width: 60ch; margin-inline: 0; text-align: left; }
 section[data-layout="split"] nav.actions, section[data-layout="split"] .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.4rem; }
@@ -90,10 +90,10 @@ section[data-layout="split"] li { margin-bottom: 0.45rem; }
 
 /* Sections */
 main > section:not(.hero) > .container > header { margin-bottom: 1.5rem; }
-main > section:not(.hero) > .container > header small { display: block; font-family: var(--a-font-family-mono); font-size: 0.74rem;
+main > section:not(.hero) > .container > header small { display: block; font-family: var(--a-font-family-mono); font-size: 0.78rem; font-weight: 700;
   letter-spacing: 0.15em; text-transform: uppercase; color: var(--a-color-primary-light); margin-bottom: 0.35rem; }
 main > section { padding-block: clamp(2rem, 5vw, 3.5rem); }
-article.card > header small, article.card > small { display: block; font-family: var(--a-font-family-mono); font-size: 0.72rem;
+article.card > header small, article.card > small { display: block; font-family: var(--a-font-family-mono); font-size: 0.76rem; font-weight: 700;
   letter-spacing: 0.12em; text-transform: uppercase; color: var(--a-color-primary-light); margin-bottom: 0.3rem; }
 article.card figure { margin: -1px -1px 1rem; overflow: hidden; border-radius: 12px 12px 0 0; }
 article.card figure img { display: block; width: 100%; height: auto; }
@@ -111,7 +111,7 @@ html, body { overflow-x: clip; }
 /* Podcast accent (crimson) */
 html[data-accent="crimson"] {
   --a-color-primary: #ff2e3b;
-  --a-color-primary-light: #ff6b74;
+  --a-color-primary-light: #ff8088;
   --a-color-primary-dark: #dc2626;
   --a-color-on-primary: #ffffff;
   --a-gradient-primary: radial-gradient(circle at 80% 0%, rgba(255, 46, 59, 0.24), transparent 46%),
