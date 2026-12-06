@@ -211,3 +211,39 @@ iframe.acm-frame {
   display: block;
   margin-top: 0.35rem;
 }
+
+/* Dark-mode base Axicons SVG internal fill fix & footer social icon bar */
+.axicon:not(.premium) svg [fill="#000"],
+.axicon:not(.premium) svg [fill="#000000"] {
+  fill: currentColor;
+}
+nav.social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+nav.social > a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 10px;
+  background: var(--a-color-surface-alt);
+  border: 1px solid var(--a-color-outline);
+  color: var(--a-color-on-surface);
+  text-decoration: none;
+  transition: border-color 0.2s, color 0.2s, background-color 0.2s, transform 0.2s;
+}
+nav.social > a:hover,
+nav.social > a:focus-visible {
+  border-color: var(--a-color-primary);
+  color: var(--a-color-primary-light);
+  background: rgba(255, 46, 59, 0.14);
+  transform: translateY(-1px);
+}
+nav.social .axicon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
