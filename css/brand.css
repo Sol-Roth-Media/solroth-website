@@ -95,6 +95,7 @@ main > section:not(.hero) > .container > header small { display: block; font-fam
 main > section { padding-block: clamp(2rem, 5vw, 3.5rem); }
 article.card > header small, article.card > small { display: block; font-family: var(--a-font-family-mono); font-size: 0.76rem; font-weight: 700;
   letter-spacing: 0.12em; text-transform: uppercase; color: var(--a-color-primary-light); margin-bottom: 0.3rem; }
+.grid + article.card { margin-top: 1.25rem; }
 article.card figure { margin: -1px -1px 1rem; overflow: hidden; border-radius: 12px 12px 0 0; }
 article.card figure img { display: block; width: 100%; height: auto; }
 article.card audio { width: 100%; margin-top: 0.5rem; }
