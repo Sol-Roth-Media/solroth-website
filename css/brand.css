@@ -7,12 +7,6 @@
   font-display: swap;
 }
 
-@font-face {
-  font-family: 'NeoGothic';
-  src: url('../fonts/NeoGothic.ttf') format('truetype');
-  font-display: swap;
-}
-
 :root,
 [data-theme="dark"] {
   color-scheme: dark;
@@ -33,24 +27,44 @@
   --a-color-on-primary: #ffffff;
   --a-color-secondary: #38bdf8;
   --a-color-on-secondary: #07090d;
-  --a-gradient-primary: radial-gradient(circle at 78% 0%, rgba(255, 46, 59, 0.22), transparent 46%),
-                        radial-gradient(circle at 12% 14%, rgba(185, 28, 28, 0.18), transparent 44%),
-                        #07090d;
+  --a-gradient-ambient:
+    radial-gradient(circle at 78% 0%, rgba(255, 46, 59, 0.22), transparent 46%),
+    radial-gradient(circle at 12% 14%, rgba(185, 28, 28, 0.18), transparent 44%),
+    #07090d;
+  --a-gradient-primary: var(--a-gradient-ambient);
   --ax-surface: #07090d;
   --ax-text: #f4f1ea;
 }
 
 body { background: #07090d; color: var(--a-color-on-surface); }
 
-/* Logos (official hand-drawn marks) */
-header.main .brand { display: inline-flex; align-items: center; gap: 0.6rem; }
+/* Logos & header brand wordmark */
+header.main .brand { display: inline-flex; align-items: center; gap: 0.65rem; white-space: nowrap; flex-shrink: 0; font-size: 1rem; }
 header.main .brand img { height: 40px; width: auto; display: block; }
+header.main .brand > img[src*="logo-solroth-hardware"] { height: 24px; width: auto; display: block; }
+header.main .brand > small {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--a-font-family-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--a-color-text-muted);
+  line-height: 1;
+}
+header.main .brand > small::before {
+  content: "//";
+  color: var(--a-color-primary);
+  font-weight: 800;
+}
 section.hero h1 > img { display: block; width: min(560px, 82vw); height: auto; margin-inline: auto; }
 footer.main .logo img { height: 56px; width: auto; display: block; }
 
 /* Hero and editorial split sections */
-section.hero { text-align: left; }
-section.hero > .container { align-items: stretch; }
+section.hero[data-layout="split"] { text-align: left; }
+section.hero[data-layout="split"] > .container { align-items: stretch; }
 section[data-layout="split"] > .container {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
@@ -70,7 +84,7 @@ section[data-layout="split"] figure figcaption { position: absolute; inset: auto
 section.hero small { display: block; font-family: var(--a-font-family-mono); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.16em;
   text-transform: uppercase; color: var(--a-color-primary-light); margin-bottom: 0.9rem; }
 section[data-layout="split"] p { color: #cbd5e1; max-width: 60ch; margin-inline: 0; text-align: left; }
-section[data-layout="split"] nav.actions, section[data-layout="split"] .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.4rem; }
+section[data-layout="split"] nav.actions, section[data-layout="split"] .actions { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 0.8rem; margin-top: 1.4rem; margin-bottom: 0; }
 section[data-layout="split"] > .container > * { min-width: 0; }
 section[data-layout="split"] ul { padding-left: 1.2rem; color: #cbd5e1; margin: 0.85rem 0 0; }
 section[data-layout="split"] li { margin-bottom: 0.45rem; }
@@ -84,7 +98,18 @@ section[data-layout="split"] li { margin-bottom: 0.45rem; }
     aspect-ratio: 4 / 5;
     max-height: 540px;
     object-fit: cover;
-    object-position: center 18%;
+    object-position: center 16%;
+  }
+  section > .container > figure[data-band] img {
+    max-height: 460px;
+    object-fit: cover;
+    object-position: center 22%;
+  }
+}
+
+@media (min-width: 768px) {
+  .grid:has(> :nth-child(4):last-child) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -95,14 +120,30 @@ main > section:not(.hero) > .container > header small { display: block; font-fam
 main > section { padding-block: clamp(2rem, 5vw, 3.5rem); }
 article.card > header small, article.card > small { display: block; font-family: var(--a-font-family-mono); font-size: 0.76rem; font-weight: 700;
   letter-spacing: 0.12em; text-transform: uppercase; color: var(--a-color-primary-light); margin-bottom: 0.3rem; }
-.grid + article.card { margin-top: 1.25rem; }
+.grid + article.card,
+.grid + .grid { margin-top: 1.25rem; }
 article.card figure { margin: -1px -1px 1rem; overflow: hidden; border-radius: 12px 12px 0 0; }
 article.card figure img { display: block; width: 100%; height: auto; }
+article.card figure figcaption {
+  padding: 0.65rem 0.95rem;
+  background: var(--a-color-surface-variant);
+  border-top: 1px solid var(--a-color-outline);
+  font-family: var(--a-font-family-mono);
+  font-size: 0.72rem;
+  color: var(--a-color-on-surface-variant);
+}
 article.card audio { width: 100%; margin-top: 0.5rem; }
+section > .container > .grid + p,
+section > .container > .grid + p + p {
+  margin-top: 1.35rem;
+  text-align: center;
+  margin-inline: auto;
+}
 
 @media (max-width: 860px) {
   section[data-layout="split"] > .container { grid-template-columns: 1fr; }
   header.main .brand img { height: 34px; }
+  header.main .brand > img[src*="logo-solroth-hardware"] { height: 20px; }
 }
 
 /* Split hero alignment + audio + overflow safety */
@@ -115,13 +156,11 @@ html[data-accent="crimson"] {
   --a-color-primary-light: #ff8088;
   --a-color-primary-dark: #dc2626;
   --a-color-on-primary: #ffffff;
-  --a-gradient-primary: radial-gradient(circle at 80% 0%, rgba(255, 46, 59, 0.24), transparent 46%),
-                        radial-gradient(circle at 10% 14%, rgba(153, 27, 27, 0.22), transparent 44%),
-                        #07090d;
+  --a-gradient-primary: var(--a-gradient-ambient);
 }
 h1 strong[data-display="fray"] { display: block; font-family: 'Fray', Impact, 'Arial Black', sans-serif; font-weight: 400;
   text-transform: uppercase; letter-spacing: 0.02em; line-height: 0.95; white-space: nowrap;
-  font-size: clamp(2rem, 8.4vw, 4rem); color: #fff; text-shadow: 0 0 36px rgba(239, 68, 68, 0.35); }
+  font-size: clamp(1.65rem, 7.6vw, 4rem); color: #fff; text-shadow: 0 0 36px rgba(239, 68, 68, 0.35); }
 h1 > span { display: block; font-size: clamp(1rem, 2.4vw, 1.4rem); letter-spacing: 0.28em; text-transform: uppercase; color: #94a3b8; font-weight: 800; margin-bottom: 0.4rem; }
 section.hero[data-layout="split"] h1 { font-size: clamp(1.9rem, 4.2vw, 3.1rem); line-height: 1.08; }
 
@@ -143,36 +182,35 @@ section > .container > figure[data-band] figcaption { position: absolute; inset:
 article.card ul { padding-left: 1.2rem; color: #cbd5e1; }
 article.card li { margin-bottom: 0.4rem; }
 
-/* Header brand wordmark in custom sharp NeoGothic display face */
-header.main .brand { white-space: nowrap; flex-shrink: 0; font-size: 1rem; gap: 0.65rem; }
+/* Remaining brand text fallback (e.g., laperformancedj.com / solomonrothman.com) */
 header.main .brand > span:first-of-type,
 header.main .brand > strong {
   width: auto;
   height: auto;
   white-space: nowrap;
-  font-family: 'NeoGothic', var(--a-font-family-heading, system-ui, sans-serif);
-  font-weight: 400;
+  font-family: var(--a-font-family-heading, system-ui, sans-serif);
+  font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  font-size: 1.25rem;
+  font-size: 1.05rem;
   line-height: 1;
 }
 header.main a[aria-current="page"] {
   color: var(--a-color-primary-light);
 }
 
-/* Override inverted hero button rule so Signal Red primary CTAs pop everywhere */
+/* Override inverted hero button rule so primary CTAs keep WCAG AA >= 4.5:1 contrast everywhere */
 section.hero .button.primary,
 .button.primary {
-  background-color: var(--a-color-primary);
-  border-color: var(--a-color-primary);
+  background-color: #d91c28;
+  border-color: #d91c28;
   color: #ffffff;
-  box-shadow: 0 0 28px rgba(255, 46, 59, 0.36);
+  box-shadow: 0 0 28px rgba(255, 46, 59, 0.34);
 }
 section.hero .button.primary:hover,
 .button.primary:hover {
-  background-color: var(--a-color-primary-dark);
-  border-color: var(--a-color-primary-dark);
+  background-color: #b91c1c;
+  border-color: #b91c1c;
   color: #ffffff;
 }
 section.hero .button.outline,
@@ -228,11 +266,13 @@ form.inquiry label {
 }
 form.capture input:not([type="checkbox"]),
 form.inquiry input,
-form.inquiry select {
+form.inquiry select,
+form.inquiry textarea {
   width: 100%;
   min-width: 0;
   max-width: 100%;
   box-sizing: border-box;
+  margin-bottom: 0;
   min-height: 2.75rem;
   padding: 0.65rem 0.85rem;
   border-radius: 8px;
@@ -275,6 +315,15 @@ iframe.acm-frame {
   border: 0;
   display: block;
   margin-top: 0.35rem;
+}
+p[role="status"] {
+  margin: 0.5rem 0 0;
+  color: var(--a-color-primary-light);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+p[role="status"]:empty {
+  display: none;
 }
 
 /* Dark-mode base Axicons SVG internal fill fix & footer social icon bar */
