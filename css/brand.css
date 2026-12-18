@@ -41,7 +41,7 @@ body { background: #07090d; color: var(--a-color-on-surface); }
 /* Logos & header brand wordmark */
 header.main .brand { display: inline-flex; align-items: center; gap: 0.65rem; white-space: nowrap; flex-shrink: 0; font-size: 1rem; }
 header.main .brand img { height: 40px; width: auto; display: block; }
-header.main .brand > img[src*="logo-solroth-hardware"] { height: 24px; width: auto; display: block; }
+header.main .brand > img[src*="logo-solroth-hardware"] { height: 22px; width: auto; display: block; }
 header.main .brand > small {
   display: inline-flex;
   align-items: center;
@@ -142,8 +142,10 @@ section > .container > .grid + p + p {
 
 @media (max-width: 860px) {
   section[data-layout="split"] > .container { grid-template-columns: 1fr; }
-  header.main .brand img { height: 34px; }
-  header.main .brand > img[src*="logo-solroth-hardware"] { height: 20px; }
+  header.main .brand { gap: 0.45rem; }
+  header.main .brand img { height: 32px; }
+  header.main .brand > img[src*="logo-solroth-hardware"] { height: 16px; width: auto; }
+  header.main .brand > small { font-size: 0.68rem; letter-spacing: 0.1em; gap: 0.32rem; }
 }
 
 /* Split hero alignment + audio + overflow safety */
