@@ -364,8 +364,59 @@ nav.social .axicon {
   height: 1.25rem;
 }
 
+/* Compact wide hero option so flagship releases rise into immediate view */
+section.hero[data-density="compact"] {
+  padding-block: clamp(1rem, 2.2vw, 1.65rem) clamp(0.65rem, 1.6vw, 1rem);
+}
+section.hero[data-density="compact"] > .container {
+  align-items: center;
+}
+section.hero[data-density="compact"] h1 > img {
+  width: min(400px, 88%);
+}
+section.hero[data-density="compact"] + section#ghost {
+  padding-top: clamp(0.5rem, 1.2vw, 1rem);
+}
+figure[data-frame="wide"] {
+  align-self: center;
+}
+figure[data-frame="wide"] img {
+  aspect-ratio: 16 / 10;
+  max-height: 360px;
+  object-fit: cover;
+  object-position: center 24%;
+}
+figure[data-frame="band-portrait"] {
+  max-width: 28rem;
+  margin-inline: auto;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--a-color-outline);
+  position: relative;
+}
+figure[data-frame="band-portrait"] img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  max-height: 460px;
+  object-fit: cover;
+  object-position: center 18%;
+}
+figure[data-frame="band-portrait"] figcaption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 0.8rem 1.1rem;
+  background: linear-gradient(to top, rgba(7, 9, 13, 0.92), transparent);
+  font-family: var(--a-font-family-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #cbd5e1;
+}
+
 /* Flagship single vinyl release showcase (Axiom01 Dc <= 1, container query card) */
-#ghost > .container {
+.container:has(> article.card.release),
+#proof > .container:has(article.card.release) {
   container-type: inline-size;
 }
 article.card.release {
@@ -517,6 +568,54 @@ article.card.release > div > small {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--a-color-text-muted);
+}
+article.card.release > div > p[data-credit] {
+  width: 100%;
+  max-width: none;
+  margin: 0.9rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--a-color-outline);
+  font-family: var(--a-font-family-mono);
+  font-size: 0.7rem;
+  line-height: 1.45;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--a-color-text-muted);
+}
+article.card.press > blockquote {
+  margin: 1.35rem 0;
+  padding: 1rem 1.25rem;
+  border-left: 3px solid var(--a-color-primary);
+  background: var(--a-color-surface-variant);
+  border-radius: 0 10px 10px 0;
+  color: var(--a-color-on-surface);
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+article.card.press > dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.85rem 1.5rem;
+  margin: 1.25rem 0 0;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--a-color-outline);
+}
+article.card.press > dl > div {
+  display: grid;
+  gap: 0.2rem;
+}
+article.card.press > dl dt {
+  font-family: var(--a-font-family-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--a-color-primary-light);
+}
+article.card.press > dl dd {
+  margin: 0;
+  color: var(--a-color-text-secondary);
+  font-size: 0.94rem;
 }
 @media (max-width: 520px) {
   article.card.release > figure.vinyl {
