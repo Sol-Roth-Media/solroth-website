@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://solroth.com/news/</id>
+  <title>News &amp; Releases | DJ Sol Roth</title>
+  <subtitle>Release dates, live rig breakdowns, and studio updates straight from Los Angeles.</subtitle>
+  <updated>2026-12-26T08:00:00+00:00</updated>
+  <link rel="self" type="application/atom+xml" href="https://solroth.com/news/atom.xml"/>
+  <link rel="alternate" type="text/html" href="https://solroth.com/news/"/>
+  <generator>Axiom01 Publish</generator>
+  <entry>
+    <id>https://solroth.com/news/ghost-in-the-gears-january-22-single/</id>
+    <title>Ghost in the Gears Drops January 22, 2027</title>
+    <link rel="alternate" type="text/html" href="https://solroth.com/news/ghost-in-the-gears-january-22-single/"/>
+    <published>2026-12-26T08:00:00+00:00</published>
+    <updated>2026-12-26T08:00:00+00:00</updated>
+    <author><name>DJ Sol Roth</name></author>
+    <category term="releases" label="Releases"/>
+    <category term="bass-music" label="Bass Music"/>
+    <category term="live-rig" label="Live Rig"/>
+    <summary>The flagship single opens 2027 at 136 BPM with live 4-deck scratching, sirens, reverse rewinds, and gritty low-register vocal phrasing.</summary>
+    <content type="html">&lt;p&gt;&lt;em&gt;Ghost in the Gears&lt;/em&gt; drops &lt;strong&gt;January 22, 2027&lt;/strong&gt; across Spotify, Apple Music, and TikTok, opening the 2027 release calendar.&lt;/p&gt;
+&lt;p&gt;Built at &lt;code&gt;136 BPM&lt;/code&gt; in &lt;code&gt;D minor&lt;/code&gt; (&lt;code&gt;07A&lt;/code&gt;), the single translates the live Los Angeles booth directly into a club master: four-deck platter cuts, reverse rewinds, industrial sub weight, and dry vocal phrasing tracked on the Slate ML-1.&lt;/p&gt;
+&lt;h2&gt;Track Details&lt;/h2&gt;
+&lt;div tabindex=&quot;0&quot; role=&quot;region&quot; class=&quot;tablewrap&quot;&gt;
+&lt;table&gt;
+&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Field&lt;/th&gt;&lt;th&gt;Detail&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;Release Date&lt;/th&gt;&lt;td data-label=&quot;Detail&quot;&gt;January 22, 2027&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;Tempo / Key&lt;/th&gt;&lt;td data-label=&quot;Detail&quot;&gt;136 BPM / Dm (07A)&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;ISRC&lt;/th&gt;&lt;td data-label=&quot;Detail&quot;&gt;GXD7V2754765&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;Content ID&lt;/th&gt;&lt;td data-label=&quot;Detail&quot;&gt;OFF (creator-safe live FX intro)&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/div&gt;
+&lt;p&gt;Pre-save now via the &lt;a href=&quot;/&quot;&gt;Artist Hub&lt;/a&gt; to lock Day-1 delivery on your streaming library.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solroth.com/news/inside-the-four-deck-hybrid-concert-rig/</id>
+    <title>Inside the 4-Deck Hybrid Concert Rig</title>
+    <link rel="alternate" type="text/html" href="https://solroth.com/news/inside-the-four-deck-hybrid-concert-rig/"/>
+    <published>2026-12-21T08:00:00+00:00</published>
+    <updated>2026-12-21T08:00:00+00:00</updated>
+    <author><name>DJ Sol Roth</name></author>
+    <category term="live-rig" label="Live Rig"/>
+    <category term="hardware" label="Hardware"/>
+    <category term="bass-music" label="Bass Music"/>
+    <summary>A quick look at the real hardware powering every live DJ Sol Roth set: four decks, mounted pads, double-bass drums, synths, and multi-cam routing.</summary>
+    <content type="html">&lt;p&gt;Every livestream and stage set runs on real, isolated hardware with zero pre-recorded backup mixes.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Decks &amp;amp; Turntablism:&lt;/strong&gt; &lt;code&gt;Pioneer DDJ-FLX10&lt;/code&gt; running four live decks, active stem separation, and sharp crossfader cuts.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Live Percussion:&lt;/strong&gt; Mounted &lt;code&gt;Alesis SamplePad Pro&lt;/code&gt; for finger-drumming, one-shot drops, and fills, paired with an &lt;code&gt;Alesis Surge Mesh Pro&lt;/code&gt; kit with an extended true double bass drum pedal.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Vocals &amp;amp; Hardware Synth:&lt;/strong&gt; &lt;code&gt;Slate ML-1&lt;/code&gt; routed through &lt;code&gt;Zoom V3&lt;/code&gt; for clean live vocal control, alongside the &lt;code&gt;M-VAVE FM-1&lt;/code&gt; for live synth lines and transitions.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Multi-Camera Broadcast:&lt;/strong&gt; &lt;code&gt;Roland AeroCaster VRC-01&lt;/code&gt; switching crisp stage angles with direct board audio and zero dead air.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Every component in the booth exists for one job: turning a DJ set into a full-contact electronic concert.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://solroth.com/news/direct-first-vocal-takes-and-zero-safety-net/</id>
+    <title>Direct First Vocal Takes &amp; Zero Safety Net</title>
+    <link rel="alternate" type="text/html" href="https://solroth.com/news/direct-first-vocal-takes-and-zero-safety-net/"/>
+    <published>2026-12-14T08:00:00+00:00</published>
+    <updated>2026-12-14T08:00:00+00:00</updated>
+    <author><name>DJ Sol Roth</name></author>
+    <category term="vocals" label="Vocals"/>
+    <category term="releases" label="Releases"/>
+    <category term="studio" label="Studio"/>
+    <summary>Why flagship vocal records stay grounded in raw Slate ML-1 captures, clean mixing, and verified sub-90 Hz True Bass proof instead of synthetic stand-ins.</summary>
+    <content type="html">&lt;p&gt;Every flagship single starts with raw human takes captured on the &lt;code&gt;Slate ML-1&lt;/code&gt; in Los Angeles.&lt;/p&gt;
+&lt;p&gt;On previews like &lt;em&gt;Cold Zeros&lt;/em&gt;, you hear the direct first vocal take with light processing and honest mixing: zero AI vocal replacements and zero ghost tracks. When a release features low-register True Bass proof cuts under &lt;code&gt;90 Hz&lt;/code&gt;, the raw audio stays un-tuned so the performance speaks for itself.&lt;/p&gt;
+&lt;p&gt;Expect more studio-to-stage previews ahead of the 2027 concert slate, paired with clean 32-second teaser cuts you can audition directly on the &lt;a href=&quot;/&quot;&gt;Artist Hub&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+</feed>

@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://solroth.com/</loc>
-    <changefreq>weekly</changefreq>
-  </url>
+  <url><loc>https://solroth.com/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://solroth.com/news/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://solroth.com/news/ghost-in-the-gears-january-22-single/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://solroth.com/news/inside-the-four-deck-hybrid-concert-rig/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://solroth.com/news/direct-first-vocal-takes-and-zero-safety-net/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://solroth.com/news/tag/bass-music/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://solroth.com/news/tag/live-rig/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://solroth.com/news/tag/releases/</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>

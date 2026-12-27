@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /proof
+Disallow: /proof/
+Disallow: /listen
+Disallow: /listen/
 Sitemap: https://solroth.com/sitemap.xml

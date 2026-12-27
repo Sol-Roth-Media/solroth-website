@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>News &amp; Releases | DJ Sol Roth</title>
+    <link>https://solroth.com/news/</link>
+    <atom:link href="https://solroth.com/news/rss.xml" rel="self" type="application/rss+xml"/>
+    <description>Release dates, live rig breakdowns, and studio updates straight from Los Angeles.</description>
+    <language>en-us</language>
+    <generator>Axiom01 Publish</generator>
+    <lastBuildDate>Sat, 26 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Ghost in the Gears Drops January 22, 2027</title>
+      <link>https://solroth.com/news/ghost-in-the-gears-january-22-single/</link>
+      <guid isPermaLink="true">https://solroth.com/news/ghost-in-the-gears-january-22-single/</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+      <dc:creator>DJ Sol Roth</dc:creator>
+      <category>Releases</category>
+      <category>Bass Music</category>
+      <category>Live Rig</category>
+      <description>The flagship single opens 2027 at 136 BPM with live 4-deck scratching, sirens, reverse rewinds, and gritty low-register vocal phrasing.</description>
+      <content:encoded><![CDATA[<p><em>Ghost in the Gears</em> drops <strong>January 22, 2027</strong> across Spotify, Apple Music, and TikTok, opening the 2027 release calendar.</p>
+<p>Built at <code>136 BPM</code> in <code>D minor</code> (<code>07A</code>), the single translates the live Los Angeles booth directly into a club master: four-deck platter cuts, reverse rewinds, industrial sub weight, and dry vocal phrasing tracked on the Slate ML-1.</p>
+<h2>Track Details</h2>
+<div tabindex="0" role="region" class="tablewrap">
+<table>
+<thead><tr><th>Field</th><th>Detail</th></tr></thead>
+<tbody>
+<tr><th scope="row">Release Date</th><td data-label="Detail">January 22, 2027</td></tr>
+<tr><th scope="row">Tempo / Key</th><td data-label="Detail">136 BPM / Dm (07A)</td></tr>
+<tr><th scope="row">ISRC</th><td data-label="Detail">GXD7V2754765</td></tr>
+<tr><th scope="row">Content ID</th><td data-label="Detail">OFF (creator-safe live FX intro)</td></tr>
+</tbody>
+</table>
+</div>
+<p>Pre-save now via the <a href="/">Artist Hub</a> to lock Day-1 delivery on your streaming library.</p>]]></content:encoded>
+      <enclosure url="https://solroth.com/img/cover-ghost-in-the-gears.webp" length="0" type="image/webp"/>
+    </item>
+    <item>
+      <title>Inside the 4-Deck Hybrid Concert Rig</title>
+      <link>https://solroth.com/news/inside-the-four-deck-hybrid-concert-rig/</link>
+      <guid isPermaLink="true">https://solroth.com/news/inside-the-four-deck-hybrid-concert-rig/</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+      <dc:creator>DJ Sol Roth</dc:creator>
+      <category>Live Rig</category>
+      <category>Hardware</category>
+      <category>Bass Music</category>
+      <description>A quick look at the real hardware powering every live DJ Sol Roth set: four decks, mounted pads, double-bass drums, synths, and multi-cam routing.</description>
+      <content:encoded><![CDATA[<p>Every livestream and stage set runs on real, isolated hardware with zero pre-recorded backup mixes.</p>
+<ul>
+<li><strong>Decks &amp; Turntablism:</strong> <code>Pioneer DDJ-FLX10</code> running four live decks, active stem separation, and sharp crossfader cuts.</li>
+<li><strong>Live Percussion:</strong> Mounted <code>Alesis SamplePad Pro</code> for finger-drumming, one-shot drops, and fills, paired with an <code>Alesis Surge Mesh Pro</code> kit with an extended true double bass drum pedal.</li>
+<li><strong>Vocals &amp; Hardware Synth:</strong> <code>Slate ML-1</code> routed through <code>Zoom V3</code> for clean live vocal control, alongside the <code>M-VAVE FM-1</code> for live synth lines and transitions.</li>
+<li><strong>Multi-Camera Broadcast:</strong> <code>Roland AeroCaster VRC-01</code> switching crisp stage angles with direct board audio and zero dead air.</li>
+</ul>
+<p>Every component in the booth exists for one job: turning a DJ set into a full-contact electronic concert.</p>]]></content:encoded>
+      <enclosure url="https://solroth.com/img/ed-booth-wide.webp" length="0" type="image/webp"/>
+    </item>
+    <item>
+      <title>Direct First Vocal Takes &amp; Zero Safety Net</title>
+      <link>https://solroth.com/news/direct-first-vocal-takes-and-zero-safety-net/</link>
+      <guid isPermaLink="true">https://solroth.com/news/direct-first-vocal-takes-and-zero-safety-net/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+      <dc:creator>DJ Sol Roth</dc:creator>
+      <category>Studio</category>
+      <category>Vocals</category>
+      <category>Releases</category>
+      <description>Why flagship vocal records stay grounded in raw Slate ML-1 captures, clean mixing, and verified sub-90 Hz True Bass proof instead of synthetic stand-ins.</description>
+      <content:encoded><![CDATA[<p>Every flagship single starts with raw human takes captured on the <code>Slate ML-1</code> in Los Angeles.</p>
+<p>On previews like <em>Cold Zeros</em>, you hear the direct first vocal take with light processing and honest mixing: zero AI vocal replacements and zero ghost tracks. When a release features low-register True Bass proof cuts under <code>90 Hz</code>, the raw audio stays un-tuned so the performance speaks for itself.</p>
+<p>Expect more studio-to-stage previews ahead of the 2027 concert slate, paired with clean 32-second teaser cuts you can audition directly on the <a href="/">Artist Hub</a>.</p>]]></content:encoded>
+      <enclosure url="https://solroth.com/img/ed-mic-color.webp" length="0" type="image/webp"/>
+    </item>
+  </channel>
+</rss>
