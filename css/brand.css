@@ -81,10 +81,11 @@ section[data-layout="split"] figure img { display: block; width: 100%; height: a
 section[data-layout="split"] figure figcaption { position: absolute; inset: auto 0 0 0; padding: 0.9rem 1.1rem;
   background: linear-gradient(to top, rgba(7, 9, 13, 0.95), transparent);
   font-family: var(--a-font-family-mono); font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: #cbd5e1; }
-section.hero small { display: block; font-family: var(--a-font-family-mono); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.16em;
-  text-transform: uppercase; color: var(--a-color-primary-light); margin-bottom: 0.9rem; }
+section.hero > .container > header > small:first-child { display: block; font-family: var(--a-font-family-mono); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.16em;
+  text-transform: uppercase; color: var(--a-color-primary-light); margin-bottom: 0; }
+section.hero > .container > header > p > small { color: var(--a-color-text-muted); font-size: 0.85rem; letter-spacing: 0.02em; text-transform: none; }
 section[data-layout="split"] p { color: #cbd5e1; max-width: 60ch; margin-inline: 0; text-align: left; }
-section[data-layout="split"] nav.actions, section[data-layout="split"] .actions { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 0.8rem; margin-top: 1.4rem; margin-bottom: 0; }
+section[data-layout="split"] nav.actions, section[data-layout="split"] .actions { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 0.8rem; margin-top: 0.6rem; margin-bottom: 0; }
 section[data-layout="split"] > .container > * { min-width: 0; }
 section[data-layout="split"] ul { padding-left: 1.2rem; color: #cbd5e1; margin: 0.85rem 0 0; }
 section[data-layout="split"] li { margin-bottom: 0.45rem; }
@@ -116,13 +117,17 @@ section[data-layout="split"] li { margin-bottom: 0.45rem; }
 /* Sections */
 main > section:not(.hero) > .container > header { margin-bottom: 1.5rem; }
 main > section:not(.hero) > .container > header small { display: block; font-family: var(--a-font-family-mono); font-size: 0.78rem; font-weight: 700;
-  letter-spacing: 0.15em; text-transform: uppercase; color: var(--a-color-primary-light); margin-bottom: 0.35rem; }
+  letter-spacing: 0.15em; text-transform: uppercase; color: var(--a-color-primary-light); margin-bottom: 0; }
 main > section { padding-block: clamp(2rem, 5vw, 3.5rem); }
 article.card > header small, article.card > small { display: block; font-family: var(--a-font-family-mono); font-size: 0.76rem; font-weight: 700;
-  letter-spacing: 0.12em; text-transform: uppercase; color: var(--a-color-primary-light); margin-bottom: 0.3rem; }
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--a-color-primary-light); margin-bottom: 0; }
+article.guide > header > small,
+article.guide > aside > strong { color: var(--a-color-primary-light); }
 .grid + article.card,
-.grid + .grid { margin-top: 1.25rem; }
-article.card figure { margin: -1px -1px 1rem; overflow: hidden; border-radius: 12px 12px 0 0; }
+.grid + .grid { margin-top: var(--a-space-l, 1.5rem); }
+article.card figure { margin: calc(var(--a-card-pad, 1.25rem) * -1) calc(var(--a-card-pad, 1.25rem) * -1) 0; overflow: hidden; border-radius: 12px 12px 0 0; }
+section.feed article.card.post > figure { margin: 0; border-radius: var(--a-border-radius-base); }
+article.card > p, article.card > ul, article.card > ol { margin: 0; }
 article.card figure img { display: block; width: 100%; height: auto; }
 article.card figure figcaption {
   padding: 0.65rem 0.95rem;
@@ -132,7 +137,7 @@ article.card figure figcaption {
   font-size: 0.72rem;
   color: var(--a-color-on-surface-variant);
 }
-article.card audio { width: 100%; margin-top: 0.5rem; }
+article.card audio { width: 100%; margin-top: 0; }
 section > .container > .grid + p,
 section > .container > .grid + p + p {
   margin-top: 1.35rem;
@@ -226,8 +231,31 @@ section.hero .button.outline:hover,
   border-color: var(--a-color-primary);
   color: #ffffff;
 }
+@media (max-width: 768px) {
+  main > section { padding-block: clamp(1.75rem, 5vw, 2.5rem); }
+}
+
+@media (max-width: 520px) {
+  article.card > footer .button {
+    white-space: normal;
+    text-align: center;
+    justify-content: center;
+  }
+  form.capture > footer .button,
+  form.inquiry > footer .button {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    white-space: normal;
+  }
+}
+
 article.card > .axicon {
   color: var(--a-color-primary);
+  width: 2.25rem;
+  height: 2.25rem;
+  margin: 0;
+  flex-shrink: 0;
 }
 article.card > footer { display: flex; flex-wrap: wrap; gap: 0.55rem; align-items: center; }
 article.card > footer .button { white-space: nowrap; }
@@ -248,11 +276,11 @@ form.inquiry {
   max-width: 34rem;
   min-width: 0;
   width: 100%;
-  margin-top: 0.9rem;
-  margin-bottom: 1.25rem;
+  margin-top: 0.25rem;
+  margin-bottom: 0;
 }
 article.card > form + footer {
-  margin-top: 1.25rem;
+  margin-top: 0.25rem;
   padding-top: 1rem;
   border-top: 1px solid var(--a-color-outline);
 }
